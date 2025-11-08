@@ -115,7 +115,7 @@ This project is open-source and available under the [MIT License](LICENSE).
 ## 👤 Author
 
 **Sarthak Kumar** – Machine Learning Engineer
-[GitHub](https://github.com/Sarthak8920) | [LinkedIn]([#](https://www.linkedin.com/in/sarthak-kumar-969496259/)) 
+[GitHub](https://github.com/Sarthak8920) | [LinkedIn](https://www.linkedin.com/in/sarthak-kumar-969496259/)
 
 ---
 
